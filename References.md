@@ -2,3 +2,17 @@
 * https://keras.io/
 * https://github.com/ianmcloughlin/jupyter-teaching-notebooks/blob/master/keras-neurons.ipynb
 * https://nbviewer.jupyter.org/github/ianmcloughlin/jupyter-teaching-notebooks/blob/master/keras-and-iris.ipynb
+
+## Tensorflow
+* https://www.tensorflow.org
+* https://www.exastax.com/deep-learning/top-five-use-cases-of-tensorflow/
+
+## Flask
+* https://palletsprojects.com/p/flask/
+* https://github.com/pallets/flask
+
+## Canvas
+* https://www.html5canvastutorials.com/labs/html5-canvas-paint-application/
+
+## Events
+* 
