@@ -10,6 +10,7 @@
 ## Flask
 * https://palletsprojects.com/p/flask/
 * https://github.com/pallets/flask
+* https://stackoverflow.com/questions/13198131/how-to-save-an-html5-canvas-as-an-image-on-a-server/13198699#13198699
 
 ## Canvas
 * https://www.html5canvastutorials.com/labs/html5-canvas-paint-application/
