@@ -15,4 +15,4 @@
 * https://www.html5canvastutorials.com/labs/html5-canvas-paint-application/
 
 ## Events
-* 
+* https://api.jquery.com/category/events/mouse-events/
