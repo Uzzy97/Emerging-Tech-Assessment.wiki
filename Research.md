@@ -107,5 +107,21 @@ $ env FLASK_APP=hello.py flask run
  * Serving Flask app "hello"
  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
  ```
+### References to flask
+* https://www.palletsprojects.com/p/flask/
 
-https://www.palletsprojects.com/p/flask/
+
+![MNIST](https://miro.medium.com/max/689/1*ckKefsornRG1OLC02AepeQ.png)
+
+The MNIST database is a large database of handwritten digits that is commonly used for training various image processing systems. The database is also widely used for training and testing in the field of machine learning.
+MNIST stands for: Modified National Institute of Standards and Technology database
+The black and white images from NIST were normalized to fit into a 28x28 pixel bounding box and anti-aliased, which introduced grayscale levels.
+
+## History
+The MNIST dataset was constructed from two datasets of the US National Institute of Standards and Technology (NIST). The training set consists of handwritten digits from 250 different people, 50 percent high school students, and 50 percent employees from the Census Bureau. Note that the test set contains handwritten digits from different people following the same split.
+
+### References to MNIST
+* http://yann.lecun.com/exdb/mnist/
+* https://nbviewer.jupyter.org/github/ianmcloughlin/jupyter-teaching-notebooks/blob/master/mnist.ipynb
+* http://rasbt.github.io/mlxtend/user_guide/data/mnist_data/
+
